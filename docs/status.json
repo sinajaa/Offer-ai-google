@@ -1,6 +1,18 @@
 {
  "checks": [
   {
+   "at": "2026-11-28T21:02:13Z",
+   "verdict": "DEAD",
+   "reason": [],
+   "tokens": [],
+   "new_repos": [],
+   "issues": [],
+   "errors": [
+    "gagal baca repo: HTTP Error 404: Not Found",
+    "issue gagal: HTTP Error 403: Forbidden"
+   ]
+  },
+  {
    "at": "2026-11-28T13:15:04Z",
    "verdict": "DEAD",
    "reason": [],
@@ -670,6 +682,7 @@
   }
  ],
  "known_repos": [
+  "Dgkncn/g1-acq-plus",
   "RiosWesley/ignorar-teste",
   "STAR-10086/UltraOne",
   "duwqijlk/google-trial-tool",
@@ -687,7 +700,7 @@
   "wc4440222/google-ai-offer-subscription"
  ],
  "last": {
-  "at": "2026-11-28T13:15:04Z",
+  "at": "2026-11-28T21:02:13Z",
   "verdict": "DEAD",
   "reason": [],
   "tokens": [],
@@ -695,7 +708,6 @@
   "issues": [],
   "errors": [
    "gagal baca repo: HTTP Error 404: Not Found",
-   "code search gagal: HTTP Error 429: Too Many Requests",
    "issue gagal: HTTP Error 403: Forbidden"
   ]
  }
