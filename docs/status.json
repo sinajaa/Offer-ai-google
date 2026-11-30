@@ -1,6 +1,18 @@
 {
  "checks": [
   {
+   "at": "2026-11-30T23:17:51Z",
+   "verdict": "DEAD",
+   "reason": [],
+   "tokens": [],
+   "new_repos": [],
+   "issues": [],
+   "errors": [
+    "gagal baca repo: HTTP Error 404: Not Found",
+    "issue gagal: HTTP Error 403: Forbidden"
+   ]
+  },
+  {
    "at": "2026-11-30T09:58:12Z",
    "verdict": "DEAD",
    "reason": [],
@@ -750,6 +762,7 @@
   "Dgkncn/g1-acq-plus",
   "RiosWesley/ignorar-teste",
   "STAR-10086/UltraOne",
+  "catteadogcar/google-one-tools",
   "duwqijlk/google-trial-tool",
   "focusonyoursite/g-ultra",
   "gylive/google-ultra",
@@ -762,10 +775,11 @@
   "sulistta/google-one-tools",
   "suoha888/google-one-sku-research",
   "thammynakisa/google-ultra-enhanced",
+  "thanhtrung271101/google-ultra",
   "wc4440222/google-ai-offer-subscription"
  ],
  "last": {
-  "at": "2026-11-30T09:58:12Z",
+  "at": "2026-11-30T23:17:51Z",
   "verdict": "DEAD",
   "reason": [],
   "tokens": [],
@@ -773,7 +787,6 @@
   "issues": [],
   "errors": [
    "gagal baca repo: HTTP Error 404: Not Found",
-   "code search gagal: HTTP Error 429: Too Many Requests",
    "issue gagal: HTTP Error 403: Forbidden"
   ]
  }
