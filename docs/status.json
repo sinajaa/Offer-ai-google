@@ -1,6 +1,18 @@
 {
  "checks": [
   {
+   "at": "2026-12-10T02:52:13Z",
+   "verdict": "DEAD",
+   "reason": [],
+   "tokens": [],
+   "new_repos": [],
+   "issues": [],
+   "errors": [
+    "gagal baca repo: HTTP Error 404: Not Found",
+    "issue gagal: HTTP Error 403: Forbidden"
+   ]
+  },
+  {
    "at": "2026-12-09T11:59:34Z",
    "verdict": "DEAD",
    "reason": [],
@@ -998,6 +1010,7 @@
   "hoangsvit/google-ai",
   "huydu-2006/google-ultra",
   "lqvp/google-ai-pro-2y",
+  "mofyer/google-one-tools",
   "moxi000/google-ultra",
   "mrthinh307/tut-google-ai-pro-optimized",
   "namhv94/google-ultra-vi",
@@ -1008,7 +1021,7 @@
   "wc4440222/google-ai-offer-subscription"
  ],
  "last": {
-  "at": "2026-12-09T11:59:34Z",
+  "at": "2026-12-10T02:52:13Z",
   "verdict": "DEAD",
   "reason": [],
   "tokens": [],
@@ -1016,7 +1029,6 @@
   "issues": [],
   "errors": [
    "gagal baca repo: HTTP Error 404: Not Found",
-   "code search gagal: HTTP Error 429: Too Many Requests",
    "issue gagal: HTTP Error 403: Forbidden"
   ]
  }
