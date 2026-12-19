@@ -1,6 +1,18 @@
 {
  "checks": [
   {
+   "at": "2026-12-19T15:48:38Z",
+   "verdict": "DEAD",
+   "reason": [],
+   "tokens": [],
+   "new_repos": [],
+   "issues": [],
+   "errors": [
+    "gagal baca repo: HTTP Error 404: Not Found",
+    "issue gagal: HTTP Error 403: Forbidden"
+   ]
+  },
+  {
    "at": "2026-12-19T10:59:03Z",
    "verdict": "DEAD",
    "reason": [],
@@ -1313,7 +1325,7 @@
   "wc4440222/google-ai-offer-subscription"
  ],
  "last": {
-  "at": "2026-12-19T10:59:03Z",
+  "at": "2026-12-19T15:48:38Z",
   "verdict": "DEAD",
   "reason": [],
   "tokens": [],
