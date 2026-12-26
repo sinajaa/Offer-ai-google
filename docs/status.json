@@ -1,6 +1,18 @@
 {
  "checks": [
   {
+   "at": "2026-12-26T02:03:34Z",
+   "verdict": "DEAD",
+   "reason": [],
+   "tokens": [],
+   "new_repos": [],
+   "issues": [],
+   "errors": [
+    "gagal baca repo: HTTP Error 404: Not Found",
+    "issue gagal: HTTP Error 403: Forbidden"
+   ]
+  },
+  {
    "at": "2026-12-25T21:51:01Z",
    "verdict": "DEAD",
    "reason": [],
@@ -1667,15 +1679,14 @@
   "wc4440222/google-ai-offer-subscription"
  ],
  "last": {
-  "at": "2026-12-25T21:51:01Z",
+  "at": "2026-12-26T02:03:34Z",
   "verdict": "DEAD",
   "reason": [],
   "tokens": [],
   "new_repos": [],
   "issues": [],
   "errors": [
-   "gagal baca repo: HTTP Error 503: Backend.max_conn reached",
-   "code search gagal: HTTP Error 429: Too Many Requests",
+   "gagal baca repo: HTTP Error 404: Not Found",
    "issue gagal: HTTP Error 403: Forbidden"
   ]
  }
