@@ -1,6 +1,19 @@
 {
  "checks": [
   {
+   "at": "2026-12-27T09:53:43Z",
+   "verdict": "DEAD",
+   "reason": [],
+   "tokens": [],
+   "new_repos": [],
+   "issues": [],
+   "errors": [
+    "gagal baca repo: HTTP Error 503: Backend.max_conn reached",
+    "code search gagal: HTTP Error 429: Too Many Requests",
+    "issue gagal: HTTP Error 403: Forbidden"
+   ]
+  },
+  {
    "at": "2026-12-27T02:50:19Z",
    "verdict": "DEAD",
    "reason": [],
@@ -1743,14 +1756,14 @@
   "wc4440222/google-ai-offer-subscription"
  ],
  "last": {
-  "at": "2026-12-27T02:50:19Z",
+  "at": "2026-12-27T09:53:43Z",
   "verdict": "DEAD",
   "reason": [],
   "tokens": [],
   "new_repos": [],
   "issues": [],
   "errors": [
-   "gagal baca repo: HTTP Error 404: Not Found",
+   "gagal baca repo: HTTP Error 503: Backend.max_conn reached",
    "code search gagal: HTTP Error 429: Too Many Requests",
    "issue gagal: HTTP Error 403: Forbidden"
   ]
